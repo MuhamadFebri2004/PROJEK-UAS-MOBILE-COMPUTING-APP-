@@ -333,11 +333,10 @@ Implementasi **Local Notification** ketika status laundry selesai diproses.
 
 # Author
 
-**Nama Mahasiswa**
-
-Mata Kuliah : **Mobile Computing**
-
-Universitas : **(Sesuaikan dengan identitas mahasiswa)**
+NAMA        : MUHAMAD FEBRI
+Mata Kuliah : Mobile Computing
+NIM         : 24120300011
+Universitas : UNIVERSITAS CAKRAWALA
 
 ---
 
